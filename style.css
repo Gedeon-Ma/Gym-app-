@@ -1,0 +1,165 @@
+/* Core Variables for a Modern Gym Theme */
+:root {
+    --primary-color: #ef233c; /* Energetic Gym Red */
+    --primary-hover: #d90429; /* Darker red for button hovers */
+    --bg-color: #f4f6f8; /* Soft light gray for the page background */
+    --surface-color: #ffffff; /* Clean white for form containers/cards */
+    --text-main: #2b2d42; /* Dark slate for high readability */
+    --text-light: #8d99ae; /* Muted gray for footer and secondary info */
+    --nav-bg: #111418; /* Deep black/slate for the navigation header */
+    --border-radius: 8px;
+    --transition-speed: 0.3s;
+}
+
+/* Global Reset & Typography */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* Uses native system fonts for a clean, modern look without needing external font files */
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+header {
+    background-color: var(--nav-bg);
+    color: var(--surface-color);
+    padding: 2rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Main Layout Containers */
+.container, .login-container {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    background: var(--surface-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Soft, modern drop shadow */
+}
+
+/* Reduce width specifically for the login box */
+.login-container {
+    max-width: 450px;
+}
+
+/* Typography Enhancements */
+h2, h3 {
+    color: var(--text-main);
+    margin-bottom: 1.5rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 14px 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color var(--transition-speed) ease, transform 0.1s ease;
+    text-align: center;
+    text-decoration: none;
+    width: 100%; /* Makes buttons span full width of their container */
+}
+
+/* Interactive Hover Effects */
+.btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn:active {
+    transform: translateY(2px); /* Creates a "click" press down effect */
+}
+
+/* Form Controls */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    margin-bottom: 6px;
+    display: block;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1.5px solid #ced4da;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    transition: border-color var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+}
+
+/* Highlight inputs when the user clicks on them */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(239, 35, 60, 0.15);
+}
+
+/* Links */
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color var(--transition-speed) ease;
+}
+
+a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+/* Public Preview List Styling */
+.public-preview ul {
+    list-style: none;
+    padding: 0;
+}
+
+.public-preview li {
+    background: var(--bg-color);
+    margin-bottom: 1rem;
+    padding: 1.2rem;
+    border-left: 5px solid var(--primary-color); /* Cool accent line on the left */
+    border-radius: 4px;
+    font-size: 1.05rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+    color: var(--text-light);
+    font-size: 0.9rem;
+    border-top: 1px solid #eaeaea;
+}
